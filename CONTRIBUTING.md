@@ -2,7 +2,7 @@
 
 flashy-docs is the documentation hub for the Flashy ecosystem. This repository
 holds *explanations*; working code lives in
-[flashy-examples](https://github.com/AgenteLabs/flashy-examples). Link
+[flashy-examples](https://github.com/4-foundation/flashy-examples). Link
 generously between them.
 
 ## Before you open a PR
@@ -33,7 +33,7 @@ npm test              # runs the doc checks
 - **A generated file is regenerated, never hand-edited** (`shiplog.fragment.json`,
   `backlog.fragment.json`, built outputs).
 - **The licence is declared once**, in `tools/estate-licences.mjs` in flashyos —
-  this repository is Apache-2.0, holder Flashy Labs. Do not re-decide it here.
+  this repository is Apache-2.0, holder Agente Labs. Do not re-decide it here.
 - **No secret in a file, a repo, or an artifact.** Secret Manager only.
 - **Report what happened, including when it is worse than expected.**
 

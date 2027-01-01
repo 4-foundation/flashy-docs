@@ -142,7 +142,7 @@ don't work for you:
 
 ## Validation in Code (Example 13)
 
-[Example 13 in flashy-examples](https://github.com/AgenteLabs/flashy-examples/tree/main/examples/13-aao-validation)
+[Example 13 in flashy-examples](https://github.com/4-foundation/flashy-examples/tree/main/examples/13-aao-validation)
 is a faithful, dependency-free model of the `@flashyos/aao` static checker —
 `validateCharter` runs the same rules against the `aao:"0.1"` manifest, and
 `conformance` answers the seven questions (the four static answered, the three
@@ -264,7 +264,7 @@ two files — no onboarding call.
 - **What an AAO Is:** [gda.group answer](https://gda.group/answers/what-is-an-ai-autonomous-organization/)
 - **Package:** `@flashyos/aao` on npm (`npm i @flashyos/aao`); the canonical source is `packages/aao` in `AgenteLabs/flashyos`, a private repository
 - **A charter in production:** [flashyos.com/.well-known/flashyos-charter.json](https://flashyos.com/.well-known/flashyos-charter.json) — FlashyOS's own `flashyos.roles.json`, served where the conformance suite reads it (the repository that holds the file is private; the served charter is public)
-- **Working example:** [Example 13: AAO validation](https://github.com/AgenteLabs/flashy-examples/tree/main/examples/13-aao-validation)
+- **Working example:** [Example 13: AAO validation](https://github.com/4-foundation/flashy-examples/tree/main/examples/13-aao-validation)
 
 ## Next Steps
 
